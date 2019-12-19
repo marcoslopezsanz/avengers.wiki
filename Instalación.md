@@ -2,5 +2,5 @@
 1. xxx
 2. xxx
 
-Finalizar con `npm install´
+Finalizar con `npm install'
 
